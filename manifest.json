@@ -1,0 +1,10 @@
+{
+  "name": "SI-SURDIN Setda Kabupaten Semarang",
+  "short_name": "SI-SURDIN",
+  "description": "Sistem Informasi Surat Dinas & Disposisi (PWA Cepat + Kamera Langsung)",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#0ea5e9",
+  "orientation": "portrait"
+}
